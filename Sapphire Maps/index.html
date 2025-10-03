@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sapphire Maps</title>
+    <link rel="stylesheet" href="sapphire.css" />
+  </head>
+  <body>
+    <header>
+      <div class="moving-text-container">
+  <p class="moving-text">🌍 Welcome to Sapphire. with our software, the world is at your finger tips. Explore the world at your covinience🌍.</p>
+</div>
+
+      <h1>SAPPHIRE MAPS</h1>
+      <input type="text" id="search-input" placeholder="Search country..." />
+      <select id="region-filter">
+        <option value="">All Regions</option>
+        <option value="Africa">Africa</option>
+        <option value="Asia">Asia</option>
+        <option value="Europe">Europe</option>
+        <option value="Americas">Americas</option>
+        <option value="Oceania">Oceania</option>
+      </select>
+    </header>
+    
+    <main>
+      <div id="loading"></div>
+      <div id="error"></div>
+      <div id="country-list"></div>
+      <div id="country-details"></div>
+    </main>
+
+    <script src="sapphire.js"></script>
+  </body>
+</html>
